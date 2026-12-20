@@ -1,0 +1,11 @@
+# lucas-scott-dev local ignores (72b534)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.mypy_cache/
